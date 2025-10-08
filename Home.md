@@ -28,7 +28,6 @@
 
     * Use clear, concise comments to explain non-obvious logic.  
     * Avoid commenting the author; focus on the code.  
-    * Prefix comments with one word indicating type: `Important`, `Question`, `Nitpick`.  
     * Ask clarifying questions when needed; provide constructive suggestions for improvements.  
     * Try to leave positive and constructive feedback when appropriate.  
   * **PR GitHub comment guidelines:**
