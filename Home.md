@@ -22,9 +22,9 @@
 
 * **Pull Requests (PRs):**
 
+  * A mockup/template PR can be viewed in the following page: [PR Templtate](https://github.com/CampusReachEight/CampusReach_team_08/wiki/PR-Template)
   * Must be reviewed by at least **one teammate** before merging.  
   * Review must cover **both design and implementation**.
-  * A mockup/template PR can be viewed in page: [PR Templtate](https://github.com/CampusReachEight/CampusReach_team_08/wiki/PR_Template)
   * **Code comment guidelines:**
 
     * Use clear, concise comments to explain non-obvious logic.  
@@ -36,8 +36,6 @@
     * Include a brief summary of changes.  
     * Attach screenshots if the PR affects the UI.  
     * Explain the purpose and impact of the change clearly.
-
-
 
 * **Code Review Best Practices:**
 
