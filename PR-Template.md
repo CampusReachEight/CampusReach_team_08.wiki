@@ -1,8 +1,3 @@
-### Below is a template for the ideal PR format (Discretionary)
-
----
-
-
 # ✨ Summary
 
 Provide a concise yet complete summary of the feature implemented in this PR.  
