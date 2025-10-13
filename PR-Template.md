@@ -1,4 +1,6 @@
-#### Below is a template for the ideal PR format (Discretionary)
+### Below is a template for the ideal PR format (Discretionary)
+
+---
 
 
 # ✨ Summary
