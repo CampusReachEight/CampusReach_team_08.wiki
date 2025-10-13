@@ -1,72 +1,106 @@
 ## Template code:
+
 ---
+
 ### **1. TIP :bulb:**
 
 ````markdown
 > [!TIP]
 > Description of the tip or suggestion.
->
-````
+`````
 
-
+[Preview as rendered](#tip-bulb)
 
 ---
 
 ### **2. WARNING :warning:**
 
-````markdown
+```markdown
 > [!WARNING]
 > Description of the potential issue or risk.
->
-````
+```
+
+[Preview as rendered](#warning-warning)
 
 ---
 
 ### **3. CAUTION :exclamation:**
 
-````markdown
+```markdown
 > [!CAUTION]
 > Description of something that requires careful handling.
-> 
-````
+```
+
+[Preview as rendered](#caution-exclamation)
 
 ---
 
 ### **4. INFO :information_source:**
 
-````markdown
-> [!INFO]
+```markdown
+> [!NOTE]
 > General information or context for the reviewer.
-> 
-````
+```
+
+[Preview as rendered](#info-information_source)
+
+---
+
+### **5. IMPORTANT :heavy_exclamation_mark:**
+
+```markdown
+> [!IMPORTANT]
+> Critical information that requires immediate attention.
+```
+
+[Preview as rendered](#important-heavy_exclamation_mark)
 
 ---
 
 ## Example outputs:
 
 ---
+
 ### **1. TIP :bulb:**
 
+<a id="tip-bulb"></a>
+
 > [!TIP]
-> Run unit tests after each change to catch regressions early. Use `npm test --watch` for fast feedback.
+> Replace `var` with `let` or `const` for better block scoping and to avoid hoisting issues.
 
 ---
 
 ### **2. WARNING :warning:**
 
+<a id="warning-warning"></a>
+
 > [!WARNING]
-> Pushing directly to `main` without a code review can introduce critical production failures. Require at least one approval.
+> Nominatim usage policy limits requests to 1 per second. Exceeding this may lead to IP bans.
 
 ---
 
 ### **3. CAUTION :exclamation:**
 
+<a id="caution-exclamation"></a>
+
 > [!CAUTION]
-> Store API keys in a secrets manager — never commit them to the repository. If exposed, rotate immediately.
+> Logging sensitive information can lead to security vulnerabilities.
+> Avoid logging passwords or personal data, or use verbose logging levels.
 
 ---
 
 ### **4. INFO :information_source:**
 
-> [!INFO]
-> Project runs on Node.js 18 and PostgreSQL 14. Patch dependencies monthly and run `npm audit` before releases.
+<a id="info-information_source"></a>
+
+> [!NOTE]
+> This is fine but consider using a more efficient algorithm for large datasets.
+
+---
+
+### **5. IMPORTANT :heavy_exclamation_mark:**
+
+<a id="important-heavy_exclamation_mark"></a>
+
+> [!IMPORTANT]
+> Make sure to coordinate with the frontend team before making changes to the API endpoints.
