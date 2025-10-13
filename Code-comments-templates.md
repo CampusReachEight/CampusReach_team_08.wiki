@@ -1,67 +1,72 @@
-For this markdown code: ## Template code:
+## Template code:
 ---
-### **1. TIP**
+### **1. TIP :bulb:**
 
 ````markdown
-> 💡 **Tip**
+> [!TIP]
 > Description of the tip or suggestion.
 >
 ````
 
+
+
 ---
 
-### **2. WARNING**
+### **2. WARNING :warning:**
 
 ````markdown
-> ⚠️ **Warning**
+> [!WARNING]
 > Description of the potential issue or risk.
 >
 ````
 
 ---
 
-### **3. CAUTION**
+### **3. CAUTION :exclamation:**
 
 ````markdown
-> ❗ **Caution**
+> [!CAUTION]
 > Description of something that requires careful handling.
 > 
 ````
 
 ---
 
-### **4. INFO**
+### **4. INFO :information_source:**
 
 ````markdown
-> ℹ️ **Info**
+> [!INFO]
 > General information or context for the reviewer.
 > 
 ````
---- 
-## Example outputs:
----
-### **1. TIP**
 
-> 💡 **Tip**
+---
+
+## Example outputs:
+
+---
+### **1. TIP :bulb:**
+
+> [!TIP]
 > Run unit tests after each change to catch regressions early. Use `npm test --watch` for fast feedback.
 
 ---
 
-### **2. WARNING**
+### **2. WARNING :warning:**
 
-> ⚠️ **Warning**
+> [!WARNING]
 > Pushing directly to `main` without a code review can introduce critical production failures. Require at least one approval.
 
 ---
 
-### **3. CAUTION**
+### **3. CAUTION :exclamation:**
 
-> ❗ **Caution**
+> [!CAUTION]
 > Store API keys in a secrets manager — never commit them to the repository. If exposed, rotate immediately.
 
 ---
 
-### **4. INFO**
+### **4. INFO :information_source:**
 
-> ℹ️ **Info**
-> Project runs on Node.js 18 and PostgreSQL 14. Patch dependencies monthly and run `npm audit` before releases. can you 1. Make it so the outines have different colors depending on the type of comments (e.g. info = blue, tip = green, caution = red and warning = orange) 2. Make it so after each of the 4 code templates, there is a clickable text [Output preview available here] that redirects to the corresponding output example
+> [!INFO]
+> Project runs on Node.js 18 and PostgreSQL 14. Patch dependencies monthly and run `npm audit` before releases.
