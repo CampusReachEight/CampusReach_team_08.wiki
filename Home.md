@@ -26,7 +26,7 @@
   * Must be reviewed by at least **one teammate** before merging.  
   * Review must cover **both design and implementation**.
   * **Code comment guidelines:**
-
+    * Comments templates available in page [Code comments templates](https://github.com/CampusReachEight/CampusReach_team_08/wiki/Code-comments-templates)
     * Use clear, concise comments to explain non-obvious logic.  
     * Avoid commenting the author; focus on the code.  
     * Ask clarifying questions when needed; provide constructive suggestions for improvements.  
