@@ -1,4 +1,4 @@
-[Preview available here](https://github.com/CampusReachEight/CampusReach_team_08/wiki/PR-Template-(Preview))
+[**Preview available here**](https://github.com/CampusReachEight/CampusReach_team_08/wiki/PR-Template-(Preview))
 
 ```markdown
 # ✨ Summary
