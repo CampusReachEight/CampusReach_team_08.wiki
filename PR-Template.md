@@ -1,3 +1,6 @@
+[Preview available here](https://github.com/CampusReachEight/CampusReach_team_08/wiki/PR-Template-(Preview))
+
+```markdown
 # ✨ Summary
 
 Provide a concise yet complete summary of the feature implemented in this PR.  
