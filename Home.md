@@ -2,11 +2,35 @@
 
 ## 1. How to Build
 
-* **Requirements:** Android Studio (latest), JDK 11+, Android SDK (API 24+).  
-* **Setup:**  
-  * Clone repo → open in Android Studio.  
-  * Firebase config (`google-services.json`) and Google Maps API key setup → *to be added later*.  
-* **Run:** Build & deploy on emulator or device.
+Here’s a cleaner, properly formatted version of your instructions with consistent structure and indentation:
+
+---
+
+### Running the App
+
+#### 1. From the Emulator in Android Studio
+
+**Requirements:**
+
+* Android Studio (latest version)
+* JDK 11 or higher
+* Android SDK (API 24 or higher)
+
+**Setup:**
+
+1. Clone the repository and open it in Android Studio.
+2. Configure Firebase by adding `google-services.json` [Full tutorial available here](https://github.com/swent-epfl/public/blob/main/bootcamp/deliverables/B1/1-EnvironmentSetup.md)
+3. Set up your Google Maps API key in `local.properties` (optional) as MAPS_API_KEY=AIza...
+
+**Run:**
+
+* Start `MainActivity` and the app will launch in the emulator.
+
+#### 2. From an Android Mobile Device
+
+1. Download the APK from the [latest build's artifacts](https://github.com/CampusReachEight/CampusReach_team_08/actions/workflows/build.yml).
+2. Install the APK on your mobile device.
+3. Run the app.
 
 ---
 
