@@ -86,13 +86,15 @@
 ---
 
 ## 4. Design
-
 * **Figma:** [CampusReach Design](https://www.figma.com/files/team/1547656276928544643/project/462600673/CampusReachTeam8?fuid=1547656274394050997)  
 * UI built with **Jetpack Compose**.  
 * Principle: minimal, accessible, student-friendly.
 
 ### 5. Architecture
-![[Architecture Diagram](https://www.figma.com/design/yc3KeqSlTPlHXqwDUrHBgG/CampusReach?node-id=327-449)](./assets/ArchitectureDiagram.png)
+[**Architecture diagram figma available here**](https://www.figma.com/design/yc3KeqSlTPlHXqwDUrHBgG/CampusReach?node-id=327-449)
+
+
+<img width="1400" height="1000" alt="ArchitectureDiagram" src="https://github.com/user-attachments/assets/24898705-2437-45e2-ab05-3cc35513709e" />
 
 ---
 
