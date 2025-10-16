@@ -6,7 +6,7 @@
 * **Setup:**  
   * Clone repo → open in Android Studio.  
   * Firebase config (`google-services.json`) and Google Maps API key setup → *to be added later*.  
-* **Run:** Build & deploy on emulator or device.  
+* **Run:** Build & deploy on emulator or device.
 
 ---
 
@@ -89,20 +89,14 @@
 
 * **Figma:** [CampusReach Design](https://www.figma.com/files/team/1547656276928544643/project/462600673/CampusReachTeam8?fuid=1547656274394050997)  
 * UI built with **Jetpack Compose**.  
-* Principle: minimal, accessible, student-friendly.  
+* Principle: minimal, accessible, student-friendly.
 
-<iframe
-  style="border: 1px solid rgba(0, 0, 0, 0.1);"
-  width="800"
-  height="450"
-  src="https://www.figma.com/design/yc3KeqSlTPlHXqwDUrHBgG/CampusReach?node-id=327-449"
-  allowfullscreen
-></iframe>
-
+### 5. Architecture
+![[Architecture Diagram](https://www.figma.com/design/yc3KeqSlTPlHXqwDUrHBgG/CampusReach?node-id=327-449)](./assets/ArchitectureDiagram.png)
 
 ---
 
-## 5. CI/CD & Testing
+## 6. CI/CD & Testing
 
 * **GitHub CI:** See [`CI.yml`](./.github/workflows/CI.yml) for full configuration.  
 * **SonarCloud workflow:** Overview available [here](https://sonarcloud.io/project/overview?id=CampusReachEight_CampusReach_team_08)  
@@ -128,6 +122,6 @@
 
 ---
 
-## 6. Additional Resources
+## 7. Additional Resources
 
 - [Course README](https://github.com/swent-epfl/public/blob/main/project/README.md): Project and workload expectations
