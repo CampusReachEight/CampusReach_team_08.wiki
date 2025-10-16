@@ -91,6 +91,15 @@
 * UI built with **Jetpack Compose**.  
 * Principle: minimal, accessible, student-friendly.  
 
+<iframe
+  style="border: 1px solid rgba(0, 0, 0, 0.1);"
+  width="800"
+  height="450"
+  src="https://www.figma.com/design/yc3KeqSlTPlHXqwDUrHBgG/CampusReach?node-id=327-449"
+  allowfullscreen
+></iframe>
+
+
 ---
 
 ## 5. CI/CD & Testing
