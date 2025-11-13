@@ -31,6 +31,7 @@ Here’s a cleaner, properly formatted version of your instructions with consist
 1. Download the APK from the [latest build's artifacts](https://github.com/CampusReachEight/CampusReach_team_08/actions/workflows/build.yml).
 2. Install the APK on your mobile device.
 3. Run the app.
+4.If the login doesn't work, download the APK [#92](https://github.com/CampusReachEight/CampusReach_team_08/actions/workflows/build.yml).
 
 ---
 
