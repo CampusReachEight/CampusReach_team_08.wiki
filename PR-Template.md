@@ -93,4 +93,7 @@ Optionally, mention **dependencies**, **related tickets**, or **potential risks*
 
 **Type:** `feature/*`  
 **Scope:** Describe the functional area (e.g., Profile, Settings, Dashboard)  
-**Issue Reference:** `#<issue_number>`  
+**Issue Reference:** `#<issue_number>`
+
+> [!NOTE]
+> _This PR description as well as code introduced by this PR was made with the help of LLMs_
