@@ -31,7 +31,6 @@ Here’s a cleaner, properly formatted version of your instructions with consist
 1. Download the APK from the [latest build's artifacts](https://github.com/CampusReachEight/CampusReach_team_08/actions/workflows/build.yml).
 2. Install the APK on your mobile device.
 3. Run the app.
-4. If the login doesn't work, download the APK [#92](https://github.com/CampusReachEight/CampusReach_team_08/actions/workflows/build.yml).
 
 ---
 
@@ -118,8 +117,6 @@ Here’s a cleaner, properly formatted version of your instructions with consist
 ### 5. Architecture
 [**Architecture diagram figma available here**](https://www.figma.com/design/yc3KeqSlTPlHXqwDUrHBgG/CampusReach?node-id=327-449)
 
-
-<img width="1400" height="1000" alt="ArchitectureDiagram" src="https://github.com/user-attachments/assets/24898705-2437-45e2-ab05-3cc35513709e" />
 
 ---
 
