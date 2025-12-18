@@ -1,8 +1,6 @@
-# 📖 CampusReach Wiki
+#  CampusReach Wiki
 
 ## 1. How to Build
-
-Here’s a cleaner, properly formatted version of your instructions with consistent structure and indentation:
 
 ---
 
