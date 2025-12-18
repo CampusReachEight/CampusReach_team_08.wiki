@@ -29,6 +29,7 @@
 1. Download the APK from the [latest build's artifacts](https://github.com/CampusReachEight/CampusReach_team_08/actions/workflows/build.yml).
 2. Install the APK on your mobile device.
 3. Run the app.
+4. in case the google authentication does not work you can download the apk from the non authentication version of the app:
 
 ---
 
