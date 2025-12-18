@@ -103,8 +103,8 @@
 | Milestone   | Due date  | Description                                                                              |
 |:------------|:---------:|:-----------------------------------------------------------------------------------------|
 | M1          | 17/10     | Functional login, overview, and profile setup interfaces + Firebase backend integration  |
-| M2          | TBD       | TBD                                                                                     |
-| M3          | TBD       | TBD                                                                                     |
+| M2          | 14/11     | Have an epic, and all things before                                                      |
+| M3          | 18/12     | Have two epics, functionnal end to end tests, all what we needed before                  |
 
 ---
 
